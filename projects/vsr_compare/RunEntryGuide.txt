@@ -1,0 +1,9 @@
+程序顶层运行顺序选择:
+方式 A：./run_all.sh 批量一键跑全部 clip、全部模型、生成对比图 + 视频 + csv
+方式 B：打开 vsr_compare_interactive.ipynb，交互式选 clip、看结果、可视化
+
+环境准备
+环境：conda activate mmedit
+权重：./download_weights.sh
+数据集：./download_datasets.sh
+准备测试 clip 到 input_lq
